@@ -43,6 +43,8 @@ Post-launch, the {redacted} & Ops team will concentrate on launching two new cha
 
 #### Architecture Overview by Channel
 
+![image](https://github.com/Paygeon/Application/assets/104737326/0a44640e-8840-4a1c-a0dd-0ed9899bad31)
+
 Due to the technical nature of this task, each channel will operate with slight variations. Let's first discuss the high-level workflow, then delve into specific technical architectures on a per-channel basis.
 
 **High-Level Workflow**
